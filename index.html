@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anna's Café - Where Every Sip Feels Like Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="brand">
+                <h1>☕ Anna's Café</h1>
+                <p>Where Every Sip Feels Like Home</p>
+            </div>
+            <button id="cart-toggle" class="cart-toggle-btn">
+                <span class="cart-icon">🛒</span>
+                <span id="cart-badge" class="cart-badge">0</span>
+            </button>
+        </div>
+        <nav>
+            <button class="nav-btn active" data-section="home">Home</button>
+            <button class="nav-btn" data-section="about">About</button>
+            <button class="nav-btn" data-section="menu">Menu</button>
+            <button class="nav-btn" data-section="innovation">Innovation</button>
+            <button class="nav-btn" data-section="contact">Contact</button>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>Welcome to Anna's Café</h2>
+        <p>We don't just serve food—we create moments. Experience quality, comfort, and exceptional service in every visit.</p>
+        <button class="cta-button" onclick="scrollToSection('menu')">Explore Our Menu</button>
+    </div>
+
+    <div class="container">
+        <!-- HOME SECTION -->
+        <section id="home-section" class="section-visible">
+            <h2>Why Choose Anna's Café?</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-icon">❤️</div>
+                    <h3>Made with Love</h3>
+                    <p>Every dish is crafted with care and passion, using the finest ingredients to ensure quality in every bite.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">✨</div>
+                    <h3>Cozy Experience</h3>
+                    <p>Our café is designed to provide a warm, relaxing atmosphere perfect for work, meetings, or simply unwinding.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Personalized Service</h3>
+                    <p>We understand your taste preferences and customize recommendations just for you using smart systems.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💰</div>
+                    <h3>Affordable Luxury</h3>
+                    <p>Premium quality doesn't have to break the bank. Enjoy gourmet experiences at budget-friendly prices.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 50px;">
+                <h2>Customer Insights</h2>
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-number">80%</div>
+                        <div class="stat-label">Social Discovery</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">60%</div>
+                        <div class="stat-label">Instagram Orders</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">⭐ 4.9</div>
+                        <div class="stat-label">Average Rating</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about-section" class="section-hidden">
+            <h2>Know Your Customer Base</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-icon">☕</div>
+                    <h3>Coffee Lovers</h3>
+                    <p>Premium espresso drinks crafted to perfection. From robust lattes to delicate cappuccinos, we've got your fix.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🍰</div>
+                    <h3>Dessert Enthusiasts</h3>
+                    <p>Indulge in our freshly baked cakes, brownies, and pastries that melt in your mouth with every bite.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🥗</div>
+                    <h3>Healthy Eaters</h3>
+                    <p>Nutritious salads, smoothie bowls, and protein-packed options for those mindful about their wellness.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🍔</div>
+                    <h3>Quick Snack Seekers</h3>
+                    <p>Fast, delicious sandwiches and light bites perfect for your lunch break or busy afternoon.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU SECTION -->
+        <section id="menu-section" class="section-hidden">
+            <h2>Our Delicious Menu</h2>
+            
+            <div class="menu-category">
+                <h3>☕ Coffee</h3>
+                <div class="menu-item" onclick="addToCart('Espresso', 120)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Espresso</span>
+                        <span class="menu-item-price">₹120</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Cappuccino', 180)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Cappuccino</span>
+                        <span class="menu-item-price">₹180</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Latte', 200)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Latte</span>
+                        <span class="menu-item-price">₹200</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Cold Brew', 150)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Cold Brew</span>
+                        <span class="menu-item-price">₹150</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Mocha', 220)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Mocha</span>
+                        <span class="menu-item-price">₹220</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Macchiato', 190)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Macchiato</span>
+                        <span class="menu-item-price">₹190</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>🍽️ Food</h3>
+                <div class="menu-item" onclick="addToCart('Sandwich', 150)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Sandwich</span>
+                        <span class="menu-item-price">₹150</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Pasta', 250)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Pasta</span>
+                        <span class="menu-item-price">₹250</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Pizza', 300)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Pizza</span>
+                        <span class="menu-item-price">₹300</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Salad Bowl', 200)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Salad Bowl</span>
+                        <span class="menu-item-price">₹200</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Paneer Wrap', 220)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Paneer Wrap</span>
+                        <span class="menu-item-price">₹220</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Veggie Burger', 180)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Veggie Burger</span>
+                        <span class="menu-item-price">₹180</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>🍰 Desserts</h3>
+                <div class="menu-item" onclick="addToCart('Brownie', 120)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Brownie</span>
+                        <span class="menu-item-price">₹120</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Cheesecake', 220)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Cheesecake</span>
+                        <span class="menu-item-price">₹220</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Chocolate Mousse', 180)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Chocolate Mousse</span>
+                        <span class="menu-item-price">₹180</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Fruit Tart', 200)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Fruit Tart</span>
+                        <span class="menu-item-price">₹200</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Muffin', 100)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Muffin</span>
+                        <span class="menu-item-price">₹100</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Tiramisu', 240)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Tiramisu</span>
+                        <span class="menu-item-price">₹240</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3>🎁 Special Combos</h3>
+                <div class="menu-item" onclick="addToCart('Coffee + Dessert Deal', 250)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Coffee + Dessert Deal</span>
+                        <span class="menu-item-price">₹250</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Lunch Special Bundle', 350)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Lunch Special Bundle</span>
+                        <span class="menu-item-price">₹350</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Breakfast Combo', 280)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Breakfast Combo</span>
+                        <span class="menu-item-price">₹280</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+                <div class="menu-item" onclick="addToCart('Afternoon Tea Set', 320)">
+                    <div class="menu-item-details">
+                        <span class="menu-item-name">Afternoon Tea Set</span>
+                        <span class="menu-item-price">₹320</span>
+                    </div>
+                    <button class="add-btn">+</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- INNOVATION SECTION -->
+        <section id="innovation-section" class="section-hidden">
+            <h2>Our Innovations</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-icon">📱</div>
+                    <h3>Digital Menu & QR Ordering</h3>
+                    <p>Skip the wait—scan, order, and enjoy. Our digital menu makes ordering quick and seamless from anywhere.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>AI-Based Recommendations</h3>
+                    <p>Personalized suggestions based on your taste and preferences. We learn what you love and recommend even better.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💳</div>
+                    <h3>Loyalty Programme</h3>
+                    <p>Earn points with every visit and redeem them for exclusive rewards, discounts, and special treats.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🚀</div>
+                    <h3>Online Booking & Delivery</h3>
+                    <p>Reserve your table in advance or get your favorites delivered to your doorstep. Convenience at your fingertips.</p>
+                </div>
+            </div>
+
+            <h2 style="margin-top: 50px;">Social Media Strategy</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-icon">📈</div>
+                    <h3>Trend-Based Content</h3>
+                    <p>We stay ahead of the curve with viral content that resonates with our community.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💬</div>
+                    <h3>Customer Engagement</h3>
+                    <p>Interactive polls, stories, and real-time chat for instant connection with our followers.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎥</div>
+                    <h3>Reels & Videos</h3>
+                    <p>Aesthetic videos showcasing our food, ambiance, and behind-the-scenes magic.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🤝</div>
+                    <h3>Influencer Collaborations</h3>
+                    <p>Partnering with content creators to reach new audiences and build brand awareness.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact-section" class="section-hidden">
+            <h2>Get In Touch</h2>
+            <div class="grid" style="grid-template-columns: 1fr;">
+                <div class="card">
+                    <h3 style="text-align: left;">Visit Us</h3>
+                    <p style="text-align: left; margin-top: 15px; color: #7a6b5f;">📍 123 Main Street, Mumbai, Maharashtra<br><br>📞 +91 98765 43210<br><br>✉️ hello@annascape.com</p>
+                    
+                    <h3 style="text-align: left; margin-top: 25px;">Hours</h3>
+                    <p style="text-align: left; margin-top: 15px; color: #7a6b5f;">
+                        Monday - Friday: 7:00 AM - 9:00 PM<br>
+                        Saturday - Sunday: 8:00 AM - 10:00 PM<br>
+                        Holidays: Closed
+                    </p>
+
+                    <div class="social-links" style="margin-top: 25px; justify-content: flex-start;">
+                        <a href="https://www.instagram.com" target="_blank">📸 Instagram</a>
+                        <a href="https://www.facebook.com" target="_blank">👍 Facebook</a>
+                        <a href="https://www.twitter.com" target="_blank">🐦 Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p><strong>Anna's Café</strong> © 2024. Where Every Sip Feels Like Home.</p>
+        <p>Crafted with ❤️ to create moments of joy and connection.</p>
+        <p style="font-size: 12px; margin-top: 15px; opacity: 0.7;">Thank you for being part of our café family!</p>
+    </footer>
+
+    <!-- Cart Overlay -->
+    <div id="cart-overlay" class="cart-overlay">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button id="close-cart" class="close-btn">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <!-- Cart items will be rendered here -->
+                <div class="empty-cart">Your cart is empty</div>
+            </div>
+            <div class="cart-summary">
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">₹0</span>
+                </div>
+                <div class="summary-line">
+                    <span>GST (5%)</span>
+                    <span id="cart-tax">₹0</span>
+                </div>
+                <div class="summary-line total">
+                    <span>Total</span>
+                    <span id="cart-total">₹0</span>
+                </div>
+                <button id="checkout-btn" class="checkout-btn" disabled>Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
